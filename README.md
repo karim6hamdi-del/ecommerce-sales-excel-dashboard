@@ -11,5 +11,5 @@ Tools: Excel (Power Query/Pivot Tables, Pivot Charts, Slicers).
 
 ![Dashboard](dashboard.png)
 
-![Before]((before.png)
-![After]((after.png)
+![Before](before.png)
+![After](after.png)
