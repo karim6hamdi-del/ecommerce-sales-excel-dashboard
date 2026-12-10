@@ -9,7 +9,7 @@ Key insights: UAE is the top market at $224,866, 2025 was the best sales year at
 
 Tools: Excel (Power Query/Pivot Tables, Pivot Charts, Slicers).
 
-![Dashboard](dashboard.png)
 
 ![Before](before.png)
 ![After](after.png)
+![Dashboard](dashboard.png)
